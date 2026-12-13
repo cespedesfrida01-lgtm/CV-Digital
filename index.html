@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            /* Paleta extraída de tu imagen */
+            /* Paleta en verde y azul claro */
             --azul-profundo: #1e4d6b;
             --turquesa: #359ca2;
             --verde-esmeralda: #5ac897;
@@ -56,8 +56,8 @@
         }
 
         .avatar-wrapper {
-            width: 155px;
-            height: 155px;
+            width: 165px;
+            height: 165px;
             border-radius: 50%;
             border: 5px solid var(--verde-claro);
             overflow: hidden;
@@ -66,13 +66,14 @@
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
         }
 
         .avatar-wrapper img {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            object-position: center top;
         }
 
         .avatar-fallback {
@@ -274,6 +275,19 @@
             color: var(--blanco);
         }
 
+        .badge-event {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.45rem 0.9rem;
+            border-radius: 8px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            background: var(--fondo-pagina);
+            color: var(--turquesa);
+            border: 1px solid var(--verde-esmeralda);
+        }
+
         /* Línea de tiempo Experiencia Laboral */
         .timeline {
             position: relative;
@@ -448,8 +462,8 @@
     <header>
         <div class="container hero-grid">
             <div class="avatar-wrapper">
-                <!-- Guarda tu foto como perfil.jpg en la misma carpeta; si no existe, mostrará tus iniciales -->
-                <img src="perfil.jpg" alt="Frida Céspedes Campos" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <!-- Tu foto Fri.jpg en la misma carpeta del repositorio -->
+                <img src="Fri.jpg" alt="Frida Céspedes Campos" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                 <span class="avatar-fallback" style="display:none;">FC</span>
             </div>
             <div class="hero-info">
@@ -468,7 +482,7 @@
 
     <nav>
         <div class="container nav-links">
-            <a href="#proyectos"><i class="fas fa-globe-americas"></i> Proyectos Propios</a>
+            <a href="#proyectos"><i class="fas fa-globe-americas"></i> Proyectos y Participaciones</a>
             <a href="#experiencia"><i class="fas fa-briefcase"></i> Experiencia Laboral</a>
             <a href="#habilidades"><i class="fas fa-laptop-code"></i> Habilidades &amp; IA</a>
             <a href="#formacion"><i class="fas fa-graduation-cap"></i> Formación &amp; Cursos</a>
@@ -480,10 +494,22 @@
 
         <!-- SECCIÓN DE PROYECTOS PROPIOS CON ENLACES INTERACTIVOS -->
         <section id="proyectos">
-            <h2 class="section-title"><i class="fas fa-layer-group"></i> Proyectos Propios y Geovisores</h2>
+            <h2 class="section-title"><i class="fas fa-layer-group"></i> Proyectos Propios, Geovisores y Participaciones</h2>
             <div class="projects-grid">
 
-                <!-- Proyecto 1: Geovisor SOBSE -->
+                <!-- Webinar ANPR -->
+                <article class="project-card">
+                    <div>
+                        <span class="project-date">Diciembre 2026</span>
+                        <h3>Webinar: Espacio Público en Perspectiva (ANPR)</h3>
+                        <p class="project-status">Participación conversando con expertas del espacio público organizado por la Asociación Nacional de Parques y Recreación (ANPR).</p>
+                    </div>
+                    <div class="project-links">
+                        <span class="badge-event"><i class="fas fa-video"></i> Ponente / Panelista ANPR</span>
+                    </div>
+                </article>
+
+                <!-- Geovisor SOBSE -->
                 <article class="project-card">
                     <div>
                         <span class="project-date">Mayo 2026</span>
@@ -497,7 +523,7 @@
                     </div>
                 </article>
 
-                <!-- Proyecto 2: Artículo ANPR -->
+                <!-- Artículo ANPR -->
                 <article class="project-card">
                     <div>
                         <span class="project-date">Febrero 2026</span>
@@ -511,7 +537,7 @@
                     </div>
                 </article>
 
-                <!-- Proyecto 3: Chenkú -->
+                <!-- Chenkú -->
                 <article class="project-card">
                     <div>
                         <span class="project-date">Diciembre 2025</span>
@@ -528,7 +554,7 @@
                     </div>
                 </article>
 
-                <!-- Proyecto 4: GeoEspacio-Mérida -->
+                <!-- GeoEspacio-Mérida -->
                 <article class="project-card">
                     <div>
                         <span class="project-date">Noviembre 2025</span>
@@ -542,7 +568,7 @@
                     </div>
                 </article>
 
-                <!-- Proyecto 5: Huitzila -->
+                <!-- Huitzila -->
                 <article class="project-card">
                     <div>
                         <span class="project-date">Octubre 2025</span>
@@ -561,7 +587,7 @@
 
         <!-- EXPERIENCIA LABORAL -->
         <section id="experiencia">
-            <h2 class="section-title"><i class="fas fa-briefcase"></i> Experiencia Laboral</h2>
+            <h2 class="section-title"><i class="fas fa-briefcase"></i> Experiencia Laboral y Gremial</h2>
             <div class="timeline">
 
                 <div class="timeline-item">
@@ -587,6 +613,17 @@
                     <ul class="job-list">
                         <li>Procesamiento de datos de campo: transcripción y vectorización de levantamientos en AutoCAD y QGIS.</li>
                         <li>Vinculación de geometría cartográfica con clave catastral actual y control de producción diaria/semanal.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="job-header">
+                        <span class="job-title">Miembro del Comité de Planeación</span>
+                        <span class="job-period">Desde Febrero 2026</span>
+                    </div>
+                    <div class="job-company">Asociación Nacional de Parques y Recreación (ANPR)</div>
+                    <ul class="job-list">
+                        <li>Membresía activa y participación estratégica dentro del Comité de Planeación de la asociación.</li>
                     </ul>
                 </div>
 
