@@ -231,4 +231,498 @@
             font-family: 'IBM Plex Mono', monospace;
             font-size: 0.78rem;
             color: var(--texto-secundario);
-            margin-bottom:
+            margin-bottom: 0.35rem;
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        .project-meta span.status {
+            color: var(--verde-acento);
+        }
+
+        .project-row h3 {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: var(--azul-tinta);
+            margin-bottom: 0.4rem;
+        }
+
+        .project-desc {
+            font-size: 0.93rem;
+            color: var(--texto-secundario);
+            margin-bottom: 0.8rem;
+        }
+
+        .action-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .doc-link {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--azul-tinta);
+            text-decoration: none;
+            background: var(--verde-suave);
+            padding: 0.35rem 0.75rem;
+            border-radius: 4px;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .doc-link:hover {
+            background: var(--azul-tinta);
+            color: #ffffff;
+        }
+
+        /* Experiencia Laboral */
+        .exp-item {
+            margin-bottom: 2.2rem;
+        }
+
+        .exp-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .exp-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .exp-role {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--azul-tinta);
+        }
+
+        .exp-date {
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.8rem;
+            color: var(--verde-acento);
+        }
+
+        .exp-org {
+            font-size: 0.94rem;
+            font-weight: 500;
+            color: var(--texto-secundario);
+            margin-bottom: 0.65rem;
+        }
+
+        .clean-list {
+            list-style: none;
+            font-size: 0.92rem;
+            color: var(--texto-principal);
+        }
+
+        .clean-list li {
+            position: relative;
+            padding-left: 1.1rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .clean-list li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: var(--verde-acento);
+        }
+
+        /* Habilidades en Tabla Editorial */
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .skills-table tr {
+            border-bottom: 1px solid var(--linea);
+        }
+
+        .skills-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .skills-table th {
+            text-align: left;
+            padding: 0.9rem 1rem 0.9rem 0;
+            width: 34%;
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--azul-tinta);
+            vertical-align: top;
+        }
+
+        .skills-table td {
+            padding: 0.9rem 0;
+            font-size: 0.92rem;
+            color: var(--texto-secundario);
+        }
+
+        /* Formación */
+        .edu-block {
+            margin-bottom: 1.3rem;
+        }
+
+        .edu-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .edu-title {
+            font-weight: 700;
+            color: var(--azul-tinta);
+            font-size: 0.98rem;
+        }
+
+        .edu-sub {
+            font-size: 0.88rem;
+            color: var(--texto-secundario);
+        }
+
+        footer {
+            padding: 2.5rem 0;
+            border-top: 1px solid var(--linea);
+            font-size: 0.84rem;
+            color: var(--texto-secundario);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .profile-header {
+                grid-template-columns: 90px 1fr;
+                gap: 1.2rem;
+            }
+            .photo-frame {
+                width: 90px;
+                height: 90px;
+            }
+            .header-content h1 {
+                font-size: 1.9rem;
+            }
+            .section-grid {
+                grid-template-columns: 1fr;
+                gap: 1.2rem;
+            }
+            .section-label {
+                position: static;
+            }
+            .skills-table th, .skills-table td {
+                display: block;
+                width: 100%;
+                padding: 0.4rem 0;
+            }
+            .skills-table tr {
+                padding: 0.6rem 0;
+                display: block;
+            }
+        }
+
+        @media print {
+            .topbar, .print-link { display: none; }
+            body { background: #ffffff; }
+            header, section { padding: 1.5rem 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="topbar">
+        <div class="wrapper topbar-inner">
+            <span class="brand-mark">Portafolio &amp; CV // CDMX</span>
+            <nav class="nav-menu">
+                <a href="#proyectos">Proyectos</a>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#herramientas">Herramientas</a>
+                <a href="#formacion">Formación</a>
+            </nav>
+        </div>
+    </div>
+
+    <div class="wrapper">
+        <header>
+            <div class="profile-header">
+                <div class="photo-frame">
+                    <img src="Fri.png" alt="Frida Céspedes Campos">
+                </div>
+                <div class="header-content">
+                    <h1>Frida Céspedes Campos</h1>
+                    <p class="role-line">Urbanista — Planeación Territorial, SIG y Geotecnología</p>
+                    <div class="meta-row">
+                        <span>Ciudad de México (11 Ago 2001)</span>
+                        <a href="mailto:cespedes.frida01@gmail.com">cespedes.frida01@gmail.com</a>
+                        <a href="tel:+525532381641">+52 55 3238 1641</a>
+                        <button onclick="window.print()" class="print-link">Imprimir / PDF ↗</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 01 PROYECTOS -->
+        <section id="proyectos">
+            <div class="section-grid">
+                <div class="section-label">
+                    <span class="section-num">01 / PORTAFOLIO</span>
+                    <h2>Proyectos y Publicaciones</h2>
+                </div>
+                <div class="project-list">
+
+                    <article class="project-row">
+                        <div class="project-meta">
+                            <span>DIC 2026</span>
+                            <span>•</span>
+                            <span class="status">Participación en Webinar — ANPR</span>
+                        </div>
+                        <h3>Espacio Público en Perspectiva</h3>
+                        <p class="project-desc">Conversatorio con especialistas del espacio público organizado por la Asociación Nacional de Parques y Recreación de México (ANPR).</p>
+                    </article>
+
+                    <article class="project-row">
+                        <div class="project-meta">
+                            <span>MAY 2026</span>
+                            <span>•</span>
+                            <span class="status">Secretaría de Obras y Servicios (SOBSE)</span>
+                        </div>
+                        <h3>Geovisor para Diagnósticos Sociodemográficos — Utopías y Sistemas Públicos de Cuidados</h3>
+                        <p class="project-desc">Desarrollo de geovisor web para automatizar diagnósticos territoriales y apoyar la toma de decisiones en equipamiento urbano, acompañado de su manual técnico y operativo.</p>
+                        <div class="action-links">
+                            <a href="https://cespedesfrida01-lgtm.github.io/Geovisor-SOBSE/" target="_blank" rel="noopener noreferrer" class="doc-link">Abrir Geovisor ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-row">
+                        <div class="project-meta">
+                            <span>FEB 2026</span>
+                            <span>•</span>
+                            <span class="status">En proceso de publicación — Revista Parques (ANPR)</span>
+                        </div>
+                        <h3>Artículo: "Análisis territorial inteligente para el espacio público"</h3>
+                        <p class="project-desc">Texto sobre el uso de geoportales y herramientas de análisis espacial como soporte para la gestión del espacio público.</p>
+                        <div class="action-links">
+                            <a href="https://anpr.org.mx/analisis-territorial-inteligente-geoportales-como-herramienta-para-la-toma-de-decisiones-en-la-gestion-del-espacio-publico/" target="_blank" rel="noopener noreferrer" class="doc-link">Consultar Artículo ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-row">
+                        <div class="project-meta">
+                            <span>DIC 2025</span>
+                            <span>•</span>
+                            <span class="status">Aprobado y en proceso PMDU — IMPLAN Mérida</span>
+                        </div>
+                        <h3>Recuperación histórica de espacio público de Chenkú, Mérida</h3>
+                        <p class="project-desc">Propuesta integral de rescate patrimonial y espacio público en el municipio de Mérida, Yucatán, con plataforma cartográfica interactiva.</p>
+                        <div class="action-links">
+                            <a href="https://heyzine.com/flip-book/b649a100a7.html" target="_blank" rel="noopener noreferrer" class="doc-link">Documento Editorial ↗</a>
+                            <a href="https://ia309745-ops.github.io/Chenk-/" target="_blank" rel="noopener noreferrer" class="doc-link">Herramienta Interactiva ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-row">
+                        <div class="project-meta">
+                            <span>NOV 2025</span>
+                            <span>•</span>
+                            <span class="status">En proceso de aprobación — Parques de México</span>
+                        </div>
+                        <h3>GeoEspacio-Mérida</h3>
+                        <p class="project-desc">Geovisualizador urbano enfocado en el análisis y diagnóstico de parques y espacios públicos en Mérida.</p>
+                        <div class="action-links">
+                            <a href="https://ia309745-ops.github.io/GeoEspacio-Merida/" target="_blank" rel="noopener noreferrer" class="doc-link">Explorar Geovisualizador ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-row">
+                        <div class="project-meta">
+                            <span>OCT 2025</span>
+                            <span>•</span>
+                            <span class="status">Aprobado y en proceso — Plan Parcial Tizayuca, Tepojaco</span>
+                        </div>
+                        <h3>El futuro de Huitzila: Respetando raíces, conectando el futuro</h3>
+                        <p class="project-desc">Instrumento de planeación y ordenamiento urbano para la localidad de Huitzila, municipio de Tizayuca, Hidalgo.</p>
+                        <div class="action-links">
+                            <a href="https://heyzine.com/flip-book/06b5ff43ce.html" target="_blank" rel="noopener noreferrer" class="doc-link">Ver Documento ↗</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 EXPERIENCIA -->
+        <section id="experiencia">
+            <div class="section-grid">
+                <div class="section-label">
+                    <span class="section-num">02 / TRAYECTORIA</span>
+                    <h2>Experiencia Laboral</h2>
+                </div>
+                <div>
+
+                    <div class="exp-item">
+                        <div class="exp-top">
+                            <span class="exp-role">Coordinadora de Proyectos</span>
+                            <span class="exp-date">OCT 2026</span>
+                        </div>
+                        <div class="exp-org">Terrasat — Vuelos Fotogramétricos, Ortofotos y Levantamiento Topográfico (Tramo Mexicali)</div>
+                        <ul class="clean-list">
+                            <li>Coordinación integral de brigadas de campo y pilotos de drones (RPAS), cronogramas y recursos de vuelo.</li>
+                            <li>Diseño de planes de vuelo (dron y avión tripulado) y ubicación estratégica de Puntos de Control Terrestre (GCP).</li>
+                            <li>Supervisión de procesamiento fotogramétrico, control de calidad de ortofotos de alta resolución y cartografía topográfica final.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-top">
+                            <span class="exp-role">Dibujante CAD / SIG</span>
+                            <span class="exp-date">JUN 2026</span>
+                        </div>
+                        <div class="exp-org">Terrasat — Actualización de Catastro del Municipio de Benito Juárez, Quintana Roo</div>
+                        <ul class="clean-list">
+                            <li>Transcripción y vectorización de levantamientos de campo en AutoCAD y QGIS, vinculando geometría con clave catastral.</li>
+                            <li>Control diario y semanal de digitalización de predios, manzanas y sectores frente a metas operativas.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-top">
+                            <span class="exp-role">Miembro del Comité de Planeación</span>
+                            <span class="exp-date">FEB 2026 – PRESENTE</span>
+                        </div>
+                        <div class="exp-org">Asociación Nacional de Parques y Recreación de México (ANPR)</div>
+                        <ul class="clean-list">
+                            <li>Participación activa y colaboración técnica dentro del Comité de Planeación de la asociación.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-top">
+                            <span class="exp-role">Profesional Técnico "A" — Sistemas Urbanos</span>
+                            <span class="exp-date">ENE 2026 – JUN 2026</span>
+                        </div>
+                        <div class="exp-org">Secretaría de Obras y Servicios de la CDMX (SOBSE) — Proyecto "Utopías"</div>
+                        <ul class="clean-list">
+                            <li>Análisis y evaluación de predios e identificación de suelo disponible por alcaldía para equipamiento urbano comunitario.</li>
+                            <li>Revisión de uso de suelo, factibilidad territorial, criterios de localización y reportes técnicos de viabilidad.</li>
+                            <li>Integración de bases de datos territoriales y coordinación con áreas de planeación urbana y obra pública.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-top">
+                            <span class="exp-role">Planeación Territorial y Desarrollo Urbano</span>
+                            <span class="exp-date">AGO 2025 – DIC 2025</span>
+                        </div>
+                        <div class="exp-org">Instituto Municipal de Planeación de Mérida (IMPLAN) — PMDUM</div>
+                        <ul class="clean-list">
+                            <li>Investigación en gabinete y campo para el Plan Municipal de Desarrollo Urbano de Mérida, Yucatán.</li>
+                            <li>Redacción de apartados de antecedentes y nivel normativo, cartografía temática y dictámenes de Consulta Pública.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-top">
+                            <span class="exp-role">Área de Proyectos de Espacio Público</span>
+                            <span class="exp-date">FEB 2025 – DIC 2025</span>
+                        </div>
+                        <div class="exp-org">Parques de México — Mérida, Yucatán</div>
+                        <ul class="clean-list">
+                            <li>Planes maestros y regeneración urbana: Paraíso (Tabasco), La Maestranza (Pachuca), Parque La Cima (Tlaquepaque), Panificadora Francisco de Montejo (Mérida) y Bosque Zoológico (Mexicali).</li>
+                            <li>Consolidación del Laboratorio de Parques y Espacios Públicos, cartografía (QGIS, Google Earth) y talleres participativos.</li>
+                        </ul>
+                    </div>
+
+                    <div class="exp-item">
+                        <div class="exp-top">
+                            <span class="exp-role">Apoyo en Dirección de Planeación</span>
+                            <span class="exp-date">JUN 2024 – AGO 2024</span>
+                        </div>
+                        <div class="exp-org">Alcaldía Iztapalapa — Colaboración con las UTOPÍAS</div>
+                        <ul class="clean-list">
+                            <li>Seguimiento de proyectos estratégicos, optimización de procesos internos e implementación de programas comunitarios.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 HERRAMIENTAS -->
+        <section id="herramientas">
+            <div class="section-grid">
+                <div class="section-label">
+                    <span class="section-num">03 / CAPACIDADES</span>
+                    <h2>Herramientas y Tecnología</h2>
+                </div>
+                <div>
+                    <table class="skills-table">
+                        <tr>
+                            <th>SIG &amp; Fotogrametría</th>
+                            <td>QGIS, ArcGIS, Google Earth, Global Mapper, Pix4D, Agisoft, Manejo de Drones (RPAS)</td>
+                        </tr>
+                        <tr>
+                            <th>CAD &amp; Editorial</th>
+                            <td>AutoCAD, SketchUp, Adobe Illustrator, InDesign, Photoshop</td>
+                        </tr>
+                        <tr>
+                            <th>Código &amp; Datos</th>
+                            <td>Python, GitHub, Visual Studio Code, Maquetación Web Básica, Excel, Notion, Dropbox</td>
+                        </tr>
+                        <tr>
+                            <th>IA Aplicada</th>
+                            <td>Claude, Claude Code (creación de agentes y skills), Gemini, ChatGPT</td>
+                        </tr>
+                        <tr>
+                            <th>Idiomas</th>
+                            <td>Español (Nativo), Inglés (B2)</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 FORMACIÓN Y ACADÉMICA -->
+        <section id="formacion">
+            <div class="section-grid">
+                <div class="section-label">
+                    <span class="section-num">04 / ESTUDIOS</span>
+                    <h2>Formación y Actividad Académica</h2>
+                </div>
+                <div>
+                    <div class="edu-block">
+                        <div class="edu-title">Licenciatura en Urbanismo (2022 – En curso)</div>
+                        <div class="edu-sub">Facultad de Arquitectura, Universidad Nacional Autónoma de México (UNAM)</div>
+                    </div>
+                    <div class="edu-block">
+                        <div class="edu-title">Movilidad Estudiantil — Intercambio Académico (Ene – Jun 2025)</div>
+                        <div class="edu-sub">Universidad Autónoma de Yucatán (UADY), Mérida</div>
+                    </div>
+                    <div class="edu-block">
+                        <div class="edu-title">Bachillerato Concluido (2016 – 2019)</div>
+                        <div class="edu-sub">Colegio de Bachilleres Plantel 2 "Elisa Acuña Rossetti"</div>
+                    </div>
+
+                    <div style="margin-top: 1.8rem; padding-top: 1.4rem; border-top: 1px solid var(--linea);">
+                        <ul class="clean-list">
+                            <li><strong>Curso Space Syntax (Dic 2026 – En curso):</strong> Escuela Difusa de Conocimiento Geoespacial.</li>
+                            <li><strong>Cursos UNAM / GEOMAPSA (Ago 2024):</strong> Fotointerpretación y percepción remota (Instituto de Geografía, UNAM) y Procesamiento de imágenes de dron aplicadas al manejo forestal (GEOMAPSA).</li>
+                            <li><strong>Ponente "Infancias en la Ciudad" (May 2024):</strong> Foro de la Asociación Nacional de Estudiantes de Diseño, Urbanismo y Planeación (FA, UNAM).</li>
+                            <li><strong>Proyecto "Farmacias Vivientes" (Ene – May 2024):</strong> Colaboración con CORENA y núcleos agrarios en San Gregorio Atlapulco, Xochimilco.</li>
+                            <li><strong>Congresos:</strong> XXIII Congreso Nacional de Desarrollo Urbano (ANPUD MX, Oct 2023) y XVI Congreso ALEUP (Oct 2022).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <span>Frida Céspedes Campos — Urbanista</span>
+            <span>Constancias y cartas de recomendación disponibles bajo solicitud.</span>
+        </footer>
+    </div>
+
+</body>
+</html>
